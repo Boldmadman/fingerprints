@@ -77,3 +77,6 @@ sorry: 0    custom axiom: 0    native_decide: 0
 ## License
 
 MIT
+
+
+License: MIT. To cite, see CITATION.cff (the "Cite this repository" button).

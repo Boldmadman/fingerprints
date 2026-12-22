@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: >-
+  Three self-contained files (dyn, convproc, chud): 192 theorems on limits, fingerprints and the homotopy associator, pure core Lean 4.36, zero sorry.
+authors:
+  - alias: Boldmadman
+title: fingerprints — the dynamic-mathematics line
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/Boldmadman/fingerprints"
